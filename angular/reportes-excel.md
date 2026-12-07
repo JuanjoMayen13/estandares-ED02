@@ -4,10 +4,10 @@ Cómo generar archivos `.xlsx` desde el navegador con **ExcelJS** en las aplicac
 
 | | |
 |---|---|
-| **Versión** | 1.0.0 — 2026-12-07 |
+| **Versión** | 1.0.1 — 2026-12-07 |
 | **Origen** | Servicios de exportación del portal *Business* (Angular 20), en particular `cierre-export.service.ts` (cierre de inventario) |
 | **Dependencias** | `exceljs` ^4.4.0 · `file-saver` ^2.0.5 |
-| **Estándares relacionados** | [Componente de carga](componente-carga.md) (cuándo **no** usar el overlay de pantalla completa al exportar) |
+| **Estándares relacionados** | Flutter: [flutter/reportes-excel.md](../flutter/reportes-excel.md) (librería `excel`) · [Componente de carga](componente-carga.md) (cuándo **no** usar el overlay de pantalla completa al exportar) |
 
 El código es una **plantilla**: los servicios marcados con `// PROYECTO` (`LoginService`, `ErrorModalService`, el servicio que consulta el API) y las clases CSS del botón son los de *Business*; cada proyecto los reemplaza por los suyos. Lo que el estándar fija es el resultado del archivo (encabezado, paleta, formatos, nombre) y las reglas de las secciones 5 y 18.
 
@@ -122,7 +122,7 @@ Plantilla basada en `cierre-export.service.ts` (cierre de inventario), que es el
 Reemplazar `MiReporte`, los modelos y los textos por los de la pantalla.
 
 ```ts
-// Estándar reportes Excel v1.0.0
+// Estándar reportes Excel v1.0.1
 import { formatDate } from '@angular/common';
 import { inject, Injectable } from '@angular/core';
 import * as ExcelJS from 'exceljs';
@@ -830,4 +830,5 @@ Puntos que **no** se aplican todavía en *Business* y que se proponen para una p
 
 | Versión | Fecha | Cambios |
 |---|---|---|
+| 1.0.1 | 2026-12-07 | Liga a la versión de Flutter. |
 | 1.0.0 | 2026-12-07 | Primera versión. Instalación, plantilla del servicio de exportación, uso desde el componente y referencia de ExcelJS, tomados de los reportes del portal *Business*. |

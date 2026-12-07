@@ -30,7 +30,7 @@ Hay una carpeta por tecnología. Cada estándar vive en su propio archivo y se v
 
 | Estándar | Angular | Flutter | Versión |
 |---|---|---|---|
-| Reportes Excel con ExcelJS (estilos, formatos, filtros, fórmulas, imágenes y descarga) | [angular/reportes-excel.md](angular/reportes-excel.md) | — | 1.0.0 |
+| Reportes Excel con ExcelJS (estilos, formatos, filtros, fórmulas, imágenes y descarga) | [angular/reportes-excel.md](angular/reportes-excel.md) | [flutter/reportes-excel.md](flutter/reportes-excel.md) | 1.0.1 (Angular) · 1.0.0 (Flutter) |
 
 ### Backend
 
@@ -46,7 +46,7 @@ Hay una carpeta por tecnología. Cada estándar vive en su propio archivo y se v
 ├── angular/     Estándares de interfaz, integración y funcionalidades para aplicaciones web (Angular, con Tailwind o CSS puro)
 │   ├── diseno-login/      Estándar en carpeta: README.md + código, traducciones, imágenes y demo
 │   └── pantalla-inicio/   Estándar en carpeta: README.md + código, traducciones y demo
-├── flutter/     Estándares de interfaz e integración para aplicaciones móviles (Flutter)
+├── flutter/     Estándares de interfaz, integración y funcionalidades para aplicaciones móviles (Flutter)
 └── backend/     Estándares de servidor que tocan SQL y API a la vez
     ├── sql/     Estándares solo de base de datos (SQL Server)
     └── api/     Estándares solo del API

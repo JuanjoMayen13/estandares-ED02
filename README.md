@@ -1,9 +1,10 @@
 # Estándares de desarrollo
 
-Estándares compartidos del equipo ED02 para las aplicaciones de los distintos equipos de desarrollo. Hay tres grupos:
+Estándares compartidos del equipo ED02 para las aplicaciones de los distintos equipos de desarrollo. Hay cuatro grupos:
 
 - **Interfaz (UI):** describen **cómo se ve y cómo se comporta** un elemento de la interfaz, e incluyen el código de referencia para reproducirlo igual en todas las aplicaciones.
 - **Integración con el API:** describen **cómo debe comportarse** una aplicación ante un contrato del API (endpoints, eventos, errores), con una implementación sugerida que cada proyecto adapta.
+- **Funcionalidades:** describen **cómo se resuelve** una tarea común en el cliente (por ejemplo, exportar a Excel), con la biblioteca que se usa y una plantilla lista para copiar.
 - **Backend:** describen **cómo se construye** una pieza de servidor (base de datos SQL Server y API), con plantillas listas para copiar.
 
 Hay una carpeta por tecnología. Cada estándar vive en su propio archivo y se versiona por separado. Si trae código para copiar, imágenes o una demo, vive en su propia carpeta, con un `README.md` que es el documento del estándar.
@@ -25,6 +26,12 @@ Hay una carpeta por tecnología. Cada estándar vive en su propio archivo y se v
 |---|---|---|---|
 | Sesión única (una sola sesión activa por usuario entre web y móvil) | [angular/sesion-unica.md](angular/sesion-unica.md) | [flutter/sesion-unica.md](flutter/sesion-unica.md) | 1.0.1 (Angular) · 1.0.0 (Flutter) |
 
+### Funcionalidades
+
+| Estándar | Angular | Flutter | Versión |
+|---|---|---|---|
+| Reportes Excel con ExcelJS (estilos, formatos, filtros, fórmulas, imágenes y descarga) | [angular/reportes-excel.md](angular/reportes-excel.md) | — | 1.0.0 |
+
 ### Backend
 
 | Estándar | Capa | Archivo | Versión |
@@ -36,7 +43,7 @@ Hay una carpeta por tecnología. Cada estándar vive en su propio archivo y se v
 ## Estructura del repositorio
 
 ```
-├── angular/     Estándares de interfaz e integración para aplicaciones web (Angular, con Tailwind o CSS puro)
+├── angular/     Estándares de interfaz, integración y funcionalidades para aplicaciones web (Angular, con Tailwind o CSS puro)
 │   ├── diseno-login/      Estándar en carpeta: README.md + código, traducciones, imágenes y demo
 │   └── pantalla-inicio/   Estándar en carpeta: README.md + código, traducciones y demo
 ├── flutter/     Estándares de interfaz e integración para aplicaciones móviles (Flutter)
